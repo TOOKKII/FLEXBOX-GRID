@@ -1,4 +1,4 @@
-# 🧪 Projet Test : Maîtrise de Flexbox & CSS Grid
+# Projet Test : Maîtrise de Flexbox & CSS Grid
 
 Ce projet est un **exercice technique** réalisé dans le but d'apprendre à manipuler et à combiner les deux. 
 
