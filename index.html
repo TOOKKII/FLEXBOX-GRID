@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Grid vs Flexbox</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Section 1 : Navigation principale -->
+<section class="section-navbar">
+  <div class="card-container"> <h2 class="section-title">Navigation principale</h2>
+
+      <nav class="navbar">
+        <div class="navlogolinks">
+          <div class="logobleu">TechPro</div>
+          <div class="nav-links">
+          <a href="#" class="text-blue">Accueil</a>
+          <a href="#">Produits</a>
+          <a href="#">Services</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+        <div class="nav-auth">
+          <a href="#" class="text-blue">Se connecter</a>
+          <button class="btn-primary">S'inscrire</button>
+        </div>
+      </nav>
+
+      <div class="justification-container"> <p class="text-gris">
+        <span class="active">Justification :</span> J'ai principalement tout fait en flexbox qui pour moi etait la maniere la plus simple a faire meme si j'aurai pu faire du grid sur certaines parties comme la navbar.</p>
+      </div>
+  </div>
+</section>
+
+      <!-- Section 2 : Nos formations populaires -->
+<section class="section-formations">
+  <div class="card-container">
+    <h2 class="section-title">Nos formations populaires</h2>
+
+    <div class="formations-grid">
+      <div class="formation-card">
+        <div class="card-image">JavaScript</div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag">Développement</span>
+            <span class="duration">12h de cours</span>
+          </div>
+          <h3>JavaScript Moderne</h3>
+          <p>Maîtrisez ES6+, async/await et les frameworks modernes</p>
+          <div class="card-footer">
+            <span class="price">299 €</span>
+            <button class="btn-primary">S'inscrire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="formation-card">
+        <div class="card-image">React</div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag">Framework</span>
+            <span class="duration">15h de cours</span>
+          </div>
+          <h3>React Avancé</h3>
+          <p>Créez des applications web performantes avec React</p>
+          <div class="card-footer">
+            <span class="price">399 €</span>
+            <button class="btn-primary">S'inscrire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="formation-card">
+        <div class="card-image">Node.js</div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag">Backend</span>
+            <span class="duration">18h de cours</span>
+          </div>
+          <h3>Node.js & Express</h3>
+          <p>Développez des API REST et applications serveur</p>
+          <div class="card-footer">
+            <span class="price">449 €</span>
+            <button class="btn-primary">S'inscrire</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="justification-container">
+      <p class="text-gris">
+        <span class="active">Justification :</span> J'ai structuré cette section avec <strong>CSS Grid</strong> pour le conteneur principal car c'est la solution la plus robuste pour créer une grille de 3 colonnes parfaitement égales. À l'intérieur des cartes, j'utilise <strong>Flexbox</strong> (<strong>flex-direction: column</strong>) pour organiser le contenu verticalement. Cela permet notamment d'utiliser <strong>margin-top: auto</strong> sur le footer, garantissant que tous les prix et boutons d'inscription soient alignés horizontalement, même si la longueur des textes varie.
+      </p>
+    </div>
+  </div>
+</section>
+
+      <!-- Section 3 : Article à la une -->
+<section class="section-article">
+  <div class="card-container">
+    <h2 class="section-title">Article à la une</h2>
+    
+    <div class="article-card">
+      <div class="article-image">
+        Intelligence Artificielle
+      </div>
+      
+      <div class="article-content">
+        <div class="card-tags">
+          <span class="tag">Technologies</span>
+          <span class="duration">10 min de lecture</span>
+        </div>
+        
+        <h3>L'Impact de l'IA sur le Développement Web en 2024</h3>
+        
+        <p>L'intelligence artificielle révolutionne la façon dont nous concevons et développons des applications web. Découvrez les dernières innovations et leur impact sur l'industrie du développement...</p>
+        
+        <div class="author-info">
+          <div class="author-avatar">ML</div>
+          <div class="author-details">
+            <span class="author-name">Marie Laurent</span>
+            <span class="author-role">Lead Developer @ TechPro</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="justification-container">
+      <p class="text-gris">
+        Pour cette section, j'ai choisi de combiner les deux méthodes : <strong>CSS Grid</strong> pour la structure principale (séparation précise de l'image et du contenu) et <strong>Flexbox</strong> pour l'agencement interne des textes. Ce mix offre un contrôle total sur les proportions tout en facilitant le centrage vertical des éléments textuels, garantissant un rendu propre sur tous les écrans.
+      </p>
+    </div>
+  </div>
+</section>
+    </main>
+  </body>
+</html>
+
+      <!-- Section 4 : technologies -->
+
+<section class="section-techs">
+  <div class="card-container">
+    <h2 class="section-title">Technologies maîtrisées</h2>
+    
+    <div class="techs-langages">
+      <span class="tech-badge">React.js</span>
+      <span class="tech-badge">Vue.js</span>
+      <span class="tech-badge">Node.js</span>
+      <span class="tech-badge">TypeScript</span>
+      <span class="tech-badge">Python</span>
+      <span class="tech-badge">Docker</span>
+      <span class="tech-badge">AWS</span>
+    </div>
+
+    <div class="justification-container">
+      <p class="text-gris">
+        <span class="active">Justification :</span> J'ai choisi d'utiliser <strong>exclusivement Flexbox</strong> pour cette section. Contrairement à Grid qui impose des colonnes rigides, Flexbox permet aux badges de s'adapter naturellement à la longueur de leur texte. L'utilisation de <strong>flex-wrap</strong> et <strong>justify-content: center</strong> permet un alignement parfait et fluide, même lorsque les technologies s'empilent sur plusieurs lignes.
+      </p>
+    </div>
+  </div>
+</section>
+
+      <!-- Section 5 : projets -->
+
+<section class="section-projets">
+  <div class="card-container">
+    <h2 class="section-title">Nos projets réalisés</h2>
+    
+    <div class="projets-grid">
+      <div class="projet-card">Inspiration Visuelle</div>
+      <div class="projet-card">Grille Créative</div>
+      <div class="projet-card">Moodboard Produits</div>
+      <div class="projet-card">Univers en images</div>
+      <div class="projet-card card-grande">Collection en un coup d'œil</div>
+    </div>
+
+    <div class="justification-container">
+      <p class="text-gris">
+        <span class="active">Justification :</span> Ici, le Grid était indispensable. Gérer une carte qui prend deux colonnes (span 2) tout en gardant des alignements parfaits sur le reste de la grille est la force même du CSS Grid.
+      </p>
+    </div>
+  </div>
+</section>
